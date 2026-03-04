@@ -19,11 +19,19 @@ A clear and concise description of any alternative solutions or features you've 
 **Use Case**
 Please describe how you would use this feature in your OneStream development workflow.
 
-**Additional context**
-Add any other context or screenshots about the feature request here.
+**Feature Area**
+Which part of the extension does this relate to?
+- [ ] XML Import / Export
+- [ ] Business Rule Management
+- [ ] File Organization / Workspace
+- [ ] Code Editing / IntelliSense
+- [ ] Other (please specify)
 
 **Priority**
-How important is this feature to your workflow?
-- [ ] Nice to have
-- [ ] Important
-- [ ] Critical
+How important is this feature to your workflow? (select one)
+- [ ] Nice to have — would be a welcome improvement
+- [ ] Important — significantly impacts my productivity
+- [ ] Critical — blocking my workflow
+
+**Additional context**
+Add any other context or screenshots about the feature request here.
